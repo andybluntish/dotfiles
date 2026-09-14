@@ -1,7 +1,7 @@
 set fish_greeting
 
-set -x EDITOR nvim
-set -x VISUAL nvim
+set -x EDITOR vim
+set -x VISUAL vim
 set -x PAGER "less -X"
 set -x PNPM_HOME "$HOME/.pnpm"
 set -x ASDF_DATA_DIR "$HOME/.asdf"
@@ -21,8 +21,6 @@ fish_add_path "$HOME/go/bin"
 fish_add_path -a "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 fish_add_path -a "/Applications/Blender.app/Contents/MacOS"
 
-abbr -a vim $EDITOR
-abbr -a nvim $EDITOR
 abbr -a g git
 abbr -a gg lazygit
 abbr -a gup "git gup"
