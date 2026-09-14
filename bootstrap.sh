@@ -112,6 +112,7 @@ link "gitignore"
 link "hushlogin"
 link "tmux.conf"
 link "editorconfig"
+link "vimrc"
 
 mkdir -p "${HOME}/.config/ghostty"
 link "config/ghostty/config" "${HOME}/.config/ghostty/"
