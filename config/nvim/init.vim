@@ -106,7 +106,7 @@ nnoremap <Leader>z :call ToggleZoomWindow()<CR>
 autocmd BufNewFile,BufRead *.{webc,njk,ejs} setlocal filetype=html
 autocmd BufNewFile,BufRead *.{rjs,rbw,gem,gemspec,ru,rake} setlocal filetype=ruby
 autocmd BufNewFile,BufRead {Gemfile,Guardfile,Rakefile,Capfile,Procfile} setlocal filetype=ruby
-autocmd BufNewFile,BufRead .{env,envrc} setlocal filetype=sh
+autocmd BufNewFile,BufRead .{env,envrc,env.*} setlocal filetype=env
 autocmd BufNewFile,BufRead *.go.html setlocal filetype=gotmpl
 
 " Filetype-specific settings
@@ -168,6 +168,13 @@ imap <C-x><C-k> <Plug>(fzf-complete-word)
 imap <C-x><C-f> <Plug>(fzf-complete-path)
 imap <C-x><C-j> <Plug>(fzf-complete-file)
 imap <C-x><C-l> <Plug>(fzf-complete-line)
+
+" ------------------------------------------------------------------------------
+" Copilot
+" ------------------------------------------------------------------------------
+
+" Disable Copilot in .env files
+let g:copilot_filetypes = { 'env': v:false }
 
 " ------------------------------------------------------------------------------
 " LSP
