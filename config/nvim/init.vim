@@ -13,7 +13,7 @@ Plug 'neovim/nvim-lspconfig'
 Plug 'mason-org/mason.nvim'
 Plug 'mason-org/mason-lspconfig.nvim'
 Plug 'ray-x/lsp_signature.nvim'
-Plug 'zbirenbaum/copilot.lua'
+Plug 'github/copilot.vim'
 
 call plug#end()
 
@@ -264,22 +264,4 @@ lua << EOF
 
   -- Signature
   require('lsp_signature').setup({})
-
-  -- Copilot
-  require('copilot').setup({
-    suggestion = {
-      auto_trigger = true,
-    },
-    panel = { auto_refresh = true },
-    filetypes = {
-      sh = function ()
-        if string.match(vim.fs.basename(vim.api.nvim_buf_get_name(0)), '^%.env.*') then
-          -- disable for .env files
-          return false
-        end
-
-        return true
-      end,
-    },
-  })
 EOF
