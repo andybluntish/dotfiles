@@ -12,7 +12,6 @@ Plug 'scrooloose/nerdtree'
 Plug 'neovim/nvim-lspconfig'
 Plug 'mason-org/mason.nvim'
 Plug 'mason-org/mason-lspconfig.nvim'
-Plug 'ray-x/lsp_signature.nvim'
 Plug 'github/copilot.vim'
 
 call plug#end()
@@ -268,7 +267,4 @@ lua << EOF
       'typescript.glimmer'
     }
   })
-
-  -- Signature
-  require('lsp_signature').setup({})
 EOF
